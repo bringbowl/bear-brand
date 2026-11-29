@@ -60,6 +60,7 @@ FEATURED_REELS = {
 
 # Featured Threads Posts (plus any auto-discovered posts saved in metrics.json)
 FEATURED_THREADS = {
+    "DgSmru1gUmD": "magic_realm_review_threads", # 歡迎光臨魔法秘境一般觀影心得 Threads 串文 (2026/11/28)
     "DgPbVeSAReS": "shark_puppy_threads",  # 老兄你還記得你是一隻鯊魚嗎 (2026/11/27)
     "DgPiWBKATr4": "avengers_doomsday_threads", # 復仇者聯盟：末日之戰 Threads 串文宣傳 (2026/11/27)
     "DgOt1vYAZxf": "sunbathe_d196",        # 醫生叫我每天都要曬太陽D_196☀️ 明阿仔丟袂蒜囉 (2026/11/27)
